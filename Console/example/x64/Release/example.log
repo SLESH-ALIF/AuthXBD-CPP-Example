@@ -1,0 +1,28 @@
+﻿  main.cpp
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(227,72): warning C4293: '>>': shift count negative or too big, undefined behavior
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(234,83): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(257,75): warning C4293: '>>': shift count negative or too big, undefined behavior
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(272,73): warning C4293: '>>': shift count negative or too big, undefined behavior
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(286,14): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(317,67): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\auth.hpp(319,87): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Generating code
+  144 of 2075 functions ( 6.9%) were compiled, the rest were copied from previous compilation.
+    84 functions were new in current compilation
+    4 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  example.vcxproj -> C:\Users\SLASH ALIF\Documents\GitHub\AuthXBD\AuthXBD\Console\x64\Release\example.exe
